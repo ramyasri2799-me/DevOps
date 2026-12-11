@@ -1,0 +1,31 @@
+Linux:
+    Linux is an open-source operating system which is the interface between user and the hardware.
+    
+    Hardware ----> LINUX -----> Software 
+
+Where it is used ?
+- Cloud services 
+- Docker Container
+- Kubernetes
+- Web Servers
+- CI/CD 
+- DB Servers
+ 
+Architecture:
+       __________________________________
+       |________Application______________|
+       |________Shell____________________|
+       |________Kernel___________________|
+       |_________H/W_____________________|
+       |_________LINUX___________________|
+       |                                 |
+       |_________________________________|
+H\W: CPU, RAM, Disk, Network
+Kernel: Core of Linux which communities with H\w and manage resources.
+Shell: Accepts commands from users and communicates with OS.
+Application: Programs running on Linux.
+
+Difference B\w Terminal and Shell?
+Terminal : The interface were we entr our commands 
+Shell: The program that interprets and executes ur commands.
+
