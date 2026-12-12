@@ -1,4 +1,4 @@
-Linux:
+1. Linux:
     Linux is an open-source operating system which is the interface between user and the hardware.
     
     Hardware ----> LINUX -----> Software 
@@ -11,7 +11,7 @@ Where it is used ?
 - CI/CD 
 - DB Servers
  
-Architecture:
+2.Architecture:
        __________________________________
        |________Application______________|
        |________Shell____________________|
@@ -24,8 +24,21 @@ H\W: CPU, RAM, Disk, Network
 Kernel: Core of Linux which communities with H\w and manage resources.
 Shell: Accepts commands from users and communicates with OS.
 Application: Programs running on Linux.
+Terminal: where we type commands.
 
 Difference B\w Terminal and Shell?
 Terminal : The interface were we entr our commands 
 Shell: The program that interprets and executes ur commands.
+
+Linux is widely used in:
+- Cloud infrastructure (Azure, AWS, GCP).
+- Docker containers.
+- Kubernetes clusters.
+- CI/CD pipelines.
+- Application hosting.
+- Automation and scripting.
+- Production servers.
+For example, in a DevOps environment, you might connect to an Azure Linux VM through SSH and troubleshoot an application that is not responding.
+
+
 
